@@ -5,7 +5,13 @@
 ---
 
 <div align="center">
+  
 支援Chrome及Chromium核心瀏覽器（Manifest V3）的ChoiceScript Game Tools擴充功能。
   
 The [ChoiceScript Game Tools extension](https://addons.mozilla.org/firefox/addon/cs-game-tools/) for Chrome and Chromium-based browsers (Manifest V3).
+
+請前往Releases頁面下載，並依照頁面上的說明進行安裝。
+
+Please go to the Releases page to download it and follow the instructions.
+
 </div>
