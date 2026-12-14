@@ -14,4 +14,8 @@ The [ChoiceScript Game Tools extension](https://addons.mozilla.org/firefox/addon
 
 Please go to the Releases page to download it and follow the instructions.
 
+---
+
+<b>Copyright 2022 [Lauren Wrubleski](https://addons.mozilla.org/firefox/user/17641832/)</b>
+
 </div>
