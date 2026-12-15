@@ -6,22 +6,19 @@
 
 <div align="center">
   
-支援Chrome及Chromium核心瀏覽器（Manifest V3）的ChoiceScript Game Tools擴充功能。
+支援Chrome及Chromium核心瀏覽器（Manifest V3）的[ChoiceScript Game Tools](https://addons.mozilla.org/firefox/addon/cs-game-tools/)擴充功能。
   
 The [ChoiceScript Game Tools extension](https://addons.mozilla.org/firefox/addon/cs-game-tools/) for Chrome and Chromium-based browsers (Manifest V3).
 
-請前往Releases頁面下載，並依照頁面上的說明進行安裝。
+請前往[Releases](https://github.com/cenxiu/ChoiceScript-Game-Tools/releases)頁面下載，並依照頁面上的說明進行安裝。
 
 Please go to the [Releases](https://github.com/cenxiu/ChoiceScript-Game-Tools/releases) page to download it and follow the instructions.
 
 ---
 
-<b>Copyright 2022 [Lauren Wrubleski](https://addons.mozilla.org/firefox/user/17641832/)</b>
+<b>本專案採用[MIT授權條款](https://github.com/cenxiu/ChoiceScript-Game-Tools/blob/main/LICENSE)授權。</b>
 
-<b>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</b>
 
-<b>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</b>
-
-<b>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</b>
+<b>This project is licensed under the [MIT License](https://github.com/cenxiu/ChoiceScript-Game-Tools/blob/main/LICENSE).
 
 </div>
