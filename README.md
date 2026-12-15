@@ -16,9 +16,9 @@ Please go to the [Releases](https://github.com/cenxiu/ChoiceScript-Game-Tools/re
 
 ---
 
-<b>本專案採用[MIT授權條款](https://github.com/cenxiu/ChoiceScript-Game-Tools/blob/main/LICENSE)授權。</b>
+<b>本專案採用[MIT授權條款](LICENSE)授權。</b>
 
 
-<b>This project is licensed under the [MIT License](https://github.com/cenxiu/ChoiceScript-Game-Tools/blob/main/LICENSE).
+<b>This project is licensed under the [MIT License](LICENSE).
 
 </div>
