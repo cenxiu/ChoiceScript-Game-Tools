@@ -6,7 +6,7 @@
 
 <div align="center">
   
-支援Chrome及Chromium核心瀏覽器（Manifest V3）的[ChoiceScript Game Tools](https://addons.mozilla.org/firefox/addon/cs-game-tools/)擴充功能。
+支援Chrome及Chromium核心瀏覽器（Manifest V3）的[ChoiceScript Game Tools擴充功能](https://addons.mozilla.org/firefox/addon/cs-game-tools/)。
   
 The [ChoiceScript Game Tools extension](https://addons.mozilla.org/firefox/addon/cs-game-tools/) for Chrome and Chromium-based browsers (Manifest V3).
 
@@ -19,6 +19,6 @@ Please go to the [Releases](https://github.com/cenxiu/ChoiceScript-Game-Tools/re
 <b>本專案採用[MIT授權條款](LICENSE)授權。</b>
 
 
-<b>This project is licensed under the [MIT License](LICENSE).
+<b>This project is licensed under the [MIT License](LICENSE).</b>
 
 </div>
