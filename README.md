@@ -2,6 +2,10 @@
 <img width="96" height="96" alt="snoop-96" src="https://github.com/user-attachments/assets/7c1689fb-b64c-46ef-af3a-c20a0d9d0014">
 </p>
 
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=31&pause=1000&color=47F783&center=true&vCenter=true&width=435&lines=ChoiceScript+Game+Tools" alt="Typing SVG" /></a>
+</p>
+
 ---
 
 <div align="center">
